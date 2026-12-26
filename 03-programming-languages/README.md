@@ -32,6 +32,8 @@ This category provides comprehensive learning resources for major programming la
 - [Python Crash Course](https://nostarch.com/python-crash-course-3rd-edition) — Fast-paced introduction covering basics through projects. *(Book · Beginner · Paid)*
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — Free online book teaching practical automation with Python. *(Book · Beginner · Free)*
 - [Think Python](https://greenteapress.com/wp/think-python-3e/) — Free textbook introducing programming concepts through Python. *(Book · Beginner · Free)*
+- [Real Python](https://realpython.com/) — Tutorials and guides for Python development from beginner to advanced. *(Courses · Beginner · Paid)*
+- [Think Python (Downey)](https://greenteapress.com/wp/think-python-3rd-edition/) — Free book teaching Python programming and informatics concepts. *(Books · Beginner · Free)*
 
 ### Courses
 
@@ -48,6 +50,7 @@ This category provides comprehensive learning resources for major programming la
 
 - [C Programming: A Modern Approach](https://www.wwnorton.com/books/C-Programming-A-Modern-Approach-2nd-Edition/default.aspx) — Thorough modern treatment of C programming. *(Book · Intermediate · Paid)*
 - [Expert C Programming: Deep C Secrets](https://www.oreilly.com/library/view/expert-c-programming/9780133082043/) — Advanced topics including pointers, memory, and undefined behavior. *(Book · Advanced · Paid)*
+- [The C Programming Language (K&R)](https://www.informit.com/store/c-programming-language-9780131103627) — Definitive guide to C by its creators Kernighan and Ritchie. *(Books · Intermediate · Paid)*
 
 ### Courses
 
@@ -65,6 +68,8 @@ This category provides comprehensive learning resources for major programming la
 - [Effective C++](https://www.oreilly.com/library/view/effective-c/0201924400/) — Scott Meyers' classic on best practices and idioms. *(Book · Intermediate · Paid)*
 - [Effective Modern C++](https://www.oreilly.com/library/view/effective-modern-c/9781491908419/) — Covers C++11/14 features and best practices. *(Book · Advanced · Paid)*
 - [C++ Concurrency in Action](https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition) — Practical guide to threading and concurrency. *(Book · Advanced · Paid)*
+- [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines) — Guidelines for writing modern, safe, and efficient C++ code. *(Guides · Intermediate · Free)*
+- [A Tour of C++ (Stroustrup)](https://www.stroustrup.com/tour3.html) — Concise overview of modern C++ features and idioms. *(Books · Intermediate · Paid)*
 
 ### Courses
 
@@ -79,8 +84,9 @@ This category provides comprehensive learning resources for major programming la
 ### Books
 
 - [Effective Java](https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/) — Joshua Bloch's essential guide to Java best practices. *(Book · Intermediate · Paid)*
-- [Java Concurrency in Practice](https://javapub.oreilly.com/content/book/0321349601) — Definitive guide to Java threading. *(Book · Advanced · Paid)*
-- [On Java 8](https://www.infopub.ca/onjava8/) — Bruce Eckel's comprehensive Java 8 book. *(Book · Intermediate · Paid)*
+- [Java Concurrency in Practice](https://www.oreilly.com/library/view/java-concurrency-in/9780321349606/) — Definitive guide to Java threading. *(Book · Advanced · Paid)*
+- [MindView — Bruce Eckel](https://www.mindview.net/) — The author's site hosting his programming books, including On Java 8 and Thinking in Java. *(Website · Intermediate · Free)*
+- [Core Java (Horstmann)](https://horstmann.com/corejava/) — Comprehensive introduction to Java programming and virtual machine. *(Books · Beginner · Paid)*
 
 ### Courses
 
@@ -112,6 +118,7 @@ This category provides comprehensive learning resources for major programming la
 ### Books
 
 - [Programming TypeScript](https://www.oreilly.com/library/view/programming-typescript/9781491954287/) — Boris Cherny's guide to scalable TypeScript applications. *(Book · Intermediate · Paid)*
+- [TypeScript Documentation](https://www.typescriptlang.org/docs/) — Official documentation and handbook for TypeScript. *(Guides · Beginner · Free)*
 
 ### Courses
 
@@ -132,6 +139,7 @@ This category provides comprehensive learning resources for major programming la
 ### Courses
 
 - [Go Official Tour](https://go.dev/tour/) — Interactive browser-based Go introduction. *(Course · Beginner · Free)*
+- [Learn Go with Tests](https://quii.gitbook.io/learn-go-with-tests/) — Learn Go through test-driven development exercises. *(Courses · Beginner · Free)*
 
 ## Rust
 
@@ -144,6 +152,7 @@ This category provides comprehensive learning resources for major programming la
 
 - [The Rust Programming Language](https://doc.rust-lang.org/book/) — Free official book (also known as "The Book"). *(Book · Beginner · Free)*
 - [Rust for Rustaceans](https://nostarch.com/rust-rustaceans) — Advanced Rust programming patterns and techniques. *(Book · Advanced · Paid)*
+- [Rustlings](https://github.com/rust-lang/rustlings) — Small exercises to get you used to reading and writing Rust. *(Tools · Beginner · Free)*
 
 ### Courses
 
@@ -162,7 +171,7 @@ This category provides comprehensive learning resources for major programming la
 
 ### Courses
 
-- [Microsoft Learn C#](https://learn.microsoft.com/en-us/tracks/azuredeveloper/explore-azure-openai-with-dotnet) — Official Microsoft learning paths. *(Course · Beginner · Free)*
+- [C# Documentation — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/) — Official Microsoft documentation, tutorials, and learning paths for the C# language. *(Docs · Beginner · Free)*
 
 ## Kotlin
 
@@ -173,6 +182,7 @@ This category provides comprehensive learning resources for major programming la
 ### Books
 
 - [Kotlin in Action](https://www.manning.com/books/kotlin-in-action) — Official Kotlin book by JetBrains authors. *(Book · Intermediate · Paid)*
+- [Kotlin Documentation](https://kotlinlang.org/docs/) — Official Kotlin language documentation and tutorials. *(Guides · Beginner · Free)*
 
 ### Courses
 
@@ -216,7 +226,7 @@ This category provides comprehensive learning resources for major programming la
 ### Books
 
 - [Well-Grounded Rubyist](https://www.manning.com/books/the-well-grounded-rubyist-third-edition) — Comprehensive guide to Ruby programming. *(Book · Intermediate · Paid)*
-- [Ruby Under a Microscope](https://www.nostarch.com/rubymicro) — Deep dive into Ruby internals and implementation. *(Book · Advanced · Paid)*
+- [Ruby Documentation](https://www.ruby-lang.org/en/documentation/) — Official Ruby language documentation and resources. *(Guides · Beginner · Free)*
 
 ### Courses
 
@@ -238,7 +248,3 @@ This category provides comprehensive learning resources for major programming la
 
 - [SQLBolt](https://sqlbolt.com/) — Interactive SQL lessons with exercises. *(Course · Beginner · Free)*
 - [Mode SQL Tutorial](https://mode.com/sql-tutorial/) — Interactive SQL tutorial for data analysis. *(Course · Beginner · Free)*
-
----
-
-**Learning Path Suggestion**: Start with Python or JavaScript for broad applicability → Learn C fundamentals for understanding systems → Add Go or Rust for modern backend development → Study SQL for data manipulation.

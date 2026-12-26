@@ -19,6 +19,8 @@ This category covers fundamental data structures and algorithm design — the be
 - [The Algorithm Design Manual](https://www.algorist.com/) — Practical guide to algorithm design with real-world problem-solving strategies and a catalog of algorithmic problems. *(Book · Intermediate · Paid)*
 - [Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/) — Free online book by Jeff Erickson with rigorous mathematical treatment of algorithms and data structures. *(Book · Advanced · Free)*
 - [Algorithms Unlocked](https://mitpress.mit.edu/9780262533669/algorithms-unlocked/) — Accessible introduction to algorithms by Charles (the "i" in CLRS), suitable for readers without deep mathematical background. *(Book · Beginner · Paid)*
+- [Grokking Algorithms (Bhargava)](https://www.manning.com/books/grokking-algorithms) — Illustrated guide to algorithms for programmers and other curious people. *(Books · Beginner · Paid)*
+- [Algorithms (Dasgupta, Papadimitriou, Vazirani)](https://mitpress.mit.edu/9780262046305/) — Concise introduction to algorithm design and analysis from UC Berkeley. *(Books · Intermediate · Paid)*
 
 ### Data Structures
 
@@ -40,6 +42,7 @@ This category covers fundamental data structures and algorithm design — the be
 - [Algorithm Visualizer](https://algorithm-visualizer.org/) — Open-source platform for visualizing algorithms in real-time with code execution tracking. *(Interactive Tool · Intermediate · Free)*
 - [Data Structure Visualizations](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) — University of San Francisco's collection of animated data structure operations. *(Interactive Tool · Beginner · Free)*
 - [Bigo](https://www.bigocheatsheet.com/) — Quick reference chart for Big-O complexity of common algorithms and data structures. *(Cheat Sheet · Beginner · Free)*
+- [USACO Guide](https://usaco.guide/) — Comprehensive guide for competitive programming with structured problem sets. *(Tools · Intermediate · Free)*
 
 ## Practice Platforms
 
@@ -66,7 +69,3 @@ This category covers fundamental data structures and algorithm design — the be
 - [TopCoder Algorithms Tutorials](https://www.topcoder.com/thrive/articles) — Collection of algorithm articles covering everything from basics to advanced competitive programming techniques. *(Article · Intermediate · Free)*
 - [GeeksforGeeks Algorithm Articles](https://www.geeksforgeeks.org/fundamentals-of-algorithms/) — Categorized algorithm tutorials with implementations and complexity analysis. *(Article · Beginner · Free)*
 - [CP-Algorithms](https://cp-algorithms.com/) — Online resource covering algorithms for competitive programming with C++ implementations. *(Article · Advanced · Free)*
-
----
-
-**Learning Path Suggestion**: Start with *Algorithms Unlocked* or *VisuAlgo* for intuition → Take *MIT 6.006* or *Princeton Algorithms I* for foundations → Practice on *LeetCode* → Study *CLRS* for deep theoretical understanding → Explore *Codeforces* for advanced problem-solving.

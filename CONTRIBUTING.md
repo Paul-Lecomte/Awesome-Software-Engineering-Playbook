@@ -80,8 +80,9 @@ Additional rules:
   `**Courses**`) inside the most specific `###` subsection.
 - Use GitHub-compatible Markdown only: no badges, no raw HTML, no custom
   containers.
-- Internal cross-references between categories use relative paths, e.g.
-  `[System Design](../05-system-design/README.md)`.
+- Internal cross-references between category READMEs use relative paths from
+  the linking file (e.g. from a sibling category directory, write
+  `../05-system-design/README.md` without link syntax in this guidance text).
 - Keep the `## Contents` anchor list of each README in sync when you add or
   rename sections.
 
